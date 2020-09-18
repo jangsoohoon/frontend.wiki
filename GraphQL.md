@@ -1,1 +1,1 @@
-[https://bricoler.tistory.com/2#variables](query and mutation)
+[query and mutation](https://bricoler.tistory.com/2#variables)
